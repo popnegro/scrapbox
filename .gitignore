@@ -1,0 +1,43 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependency directories
+node_modules
+.pnp
+.pnp.js
+
+# Build output
+dist
+dist-ssr
+
+# Vite build cache
+.vite/
+
+# Log files
+logs
+*.log
+npm-debug.log*
+yarn-error.log
+yarn-debug.log
+pnpm-debug.log*
+
+# Environment variables
+# IMPORTANT: Never commit your secrets!
+.env
+.env.local
+.env.*.local
+
+# Application cache
+audit_cache.json
+
+# IDE / Editor directories
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+Thumbs.db

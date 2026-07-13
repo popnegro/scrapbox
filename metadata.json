@@ -1,0 +1,8 @@
+{
+  "name": "Scrapkit AI",
+  "description": "Enterprise-ready OSINT intelligence dashboard to scrape and synthesize market insights from Facebook, LinkedIn, Instagram, and Google Search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
